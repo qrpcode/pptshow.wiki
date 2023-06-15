@@ -9,4 +9,4 @@ English documents are machine-translated, not guaranteed to be absolutely correc
 
 # Address  
 English：https://github.com/qrpcode/pptshow/wiki/Introduction  
-中文：https://github.com/qrpcode/pptshow/wiki/%E4%BB%8B%E7%BB%8D
+中文：https://github.com/qrpcode/pptshow/wiki/%E4%B8%AD%E6%96%87%E6%96%87%E6%A1%A3
