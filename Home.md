@@ -8,5 +8,5 @@ We welcome partners who are familiar with other languages to help us with docume
 English documents are machine-translated, not guaranteed to be absolutely correct, and may have slight delays  
 
 # Address  
-English：https://github.com/qrpcode/pptshow/wiki/Introduction
+English：https://github.com/qrpcode/pptshow/wiki/Introduction  
 中文：https://github.com/qrpcode/pptshow/wiki/%E4%BB%8B%E7%BB%8D
